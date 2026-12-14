@@ -1,0 +1,20 @@
+{
+  "name": "চাকরি সহায়ক — Job Assistant for Bangladesh",
+  "short_name": "চাকরি সহায়ক",
+  "description": "বাংলাদেশের চাকরিপ্রার্থীদের জন্য AI সহায়ক — সিভি, ইন্টারভিউ ও চাকরির খোঁজায় বাংলায় উত্তর।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
